@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏆 Gerenciador de Torneios
+# 🏆 Joga Facil
 
 ### Aplicativo Android Nativo para Gerenciamento Completo de Competições Esportivas e eSports
 
