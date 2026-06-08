@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_adicionar"
+        android:icon="@android:drawable/ic_input_add"
+        android:title="@string/menu_add"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/menu_configuracoes"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:title="@string/menu_settings"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/menu_modalidades"
+        android:title="@string/menu_modalities"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_sobre"
+        android:title="@string/menu_about"
+        app:showAsAction="never" />
+
+</menu>

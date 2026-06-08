@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gerenciador de Torneios</string>
+
+    <string name="dialog_settings_title">Configurações</string>
+    <string name="dialog_suggest_filling">Sugerir preenchimento automático</string>
+    <string name="toast_settings_saved">Configurações salvas com sucesso!</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Cancelar</string>
+
+    <string name="context_menu_title">Opções do Item</string>
+    <string name="dialog_delete_title">Confirmar Exclusão</string>
+    <string name="dialog_delete_message">Tem certeza que deseja excluir este item?</string>
+    <string name="yes">Sim</string>
+    <string name="no">Não</string>
+    <string name="toast_deleted">Excluído com sucesso!</string>
+
+    <string name="toast_error_modality_empty">O nome da modalidade não pode estar vazio!</string>
+    <string name="toast_error_name">O nome do torneio não pode estar vazio!</string>
+    <string name="toast_cleared">Campos limpos!</string>
+
+    <string name="menu_add">Adicionar</string>
+    <string name="menu_settings">Configurações</string>
+    <string name="menu_modalities">Modalidades</string>
+    <string name="menu_about">Sobre</string>
+
+    <string name="default_tournament_name">Novo Torneio</string>
+    <string name="label_date">Data:</string>
+
+    <string name="hint_tournament_name">Nome do Torneio</string>
+    <string name="label_modality">Modalidade:</string>
+    <string name="cb_group_stage">Fase de Grupos</string>
+    <string name="hint_modality_name">Nome da Modalidade</string>
+    <string name="menu_save">Salvar</string>
+    <string name="menu_clear">Limpar</string>
+    <string name="menu_edit">Editar</string>
+    <string name="menu_delete">Excluir</string>
+</resources>
