@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏆 Joga Facil
+# Joga Facil
 
 ### Aplicativo Android Nativo para Gerenciamento Completo de Competições Esportivas e eSports
 
