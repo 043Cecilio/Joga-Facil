@@ -15,7 +15,7 @@
 
 ---
 
-## 📌 Sobre o Projeto
+## Sobre o Projeto
 
 O Gerenciador de Torneios é um aplicativo Android Nativo desenvolvido em Java que centraliza toda a gestão de competições esportivas e de eSports em um único lugar.
 Quem já organizou um campeonato na faculdade ou no bairro sabe a dor que é: listas de times anotadas em papel que se perdem, grupos de WhatsApp lotados de mensagens conflitantes sobre datas e resultados, planilhas improvisadas e informações espalhadas em vários lugares ao mesmo tempo. O Gerenciador de Torneios nasceu exatamente para resolver esse problema — reunindo em um único aplicativo tudo o que organizadores e atletas precisam para criar e configurar torneios por modalidade, montar elencos de times e atletas, acompanhar convites de participação e controlar cada etapa da competição diretamente do smartphone.
@@ -159,7 +159,7 @@ public class Converters {
 
 ---
 
-## ▶️ Como Executar o Projeto
+## Como Executar o Projeto
 
 ### Pré-requisitos
 
