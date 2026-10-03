@@ -144,13 +144,13 @@ public class Converters {
 ## Roadmap
 
 ```
-[✅] CRUD completo de Torneios e Modalidades com Room
-[✅] Internacionalização (EN / PT-BR)
-[✅] Menu contextual por Long Press (Editar / Excluir)
-[✅] AlertDialogs de confirmação de exclusão
-[✅] Validação de campos e Toasts localizados
-[✅] SharedPreferences com dados mockados para testes
-[✅] DatePickerDialog integrado
+[X] CRUD completo de Torneios e Modalidades com Room
+[X] Internacionalização (EN / PT-BR)
+[X] Menu contextual por Long Press (Editar / Excluir)
+[X] AlertDialogs de confirmação de exclusão
+[X] Validação de campos e Toasts localizados
+[X] SharedPreferences com dados mockados para testes
+[X] DatePickerDialog integrado
 [ ] HomeActivity — Dashboard com 3 fluxos: Novo Torneio, Convites e Eventos Futuros
 [ ] Gerenciamento dinâmico de elencos (Times + Atletas em lote por torneio)
 [ ] Sistema de Monitoramento de Convites (Aceitar / Recusar via card)
